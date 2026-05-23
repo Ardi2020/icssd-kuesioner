@@ -1,0 +1,496 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "lastUpdated": "2026-05-23",
+    "study": "ICSSD-SEA 2026 — AI Acceptance Across Indonesian Social Groups",
+    "totalItems": 42,
+    "estimatedDurationMinutes": 12,
+    "scale": {
+      "type": "Likert-7",
+      "labels": {
+        "id": {
+          "1": "Sangat Tidak Setuju",
+          "2": "Tidak Setuju",
+          "3": "Agak Tidak Setuju",
+          "4": "Netral",
+          "5": "Agak Setuju",
+          "6": "Setuju",
+          "7": "Sangat Setuju"
+        },
+        "en": {
+          "1": "Strongly Disagree",
+          "2": "Disagree",
+          "3": "Somewhat Disagree",
+          "4": "Neutral",
+          "5": "Somewhat Agree",
+          "6": "Agree",
+          "7": "Strongly Agree"
+        }
+      }
+    }
+  },
+
+  "sections": [
+    {
+      "id": "consent",
+      "title": {
+        "id": "Persetujuan Partisipasi (Informed Consent)",
+        "en": "Informed Consent"
+      },
+      "description": {
+        "id": "Studi ini meneliti persepsi masyarakat Indonesia terhadap Kecerdasan Buatan (AI). Partisipasi bersifat sukarela, jawaban Anda anonim, dan data hanya digunakan untuk tujuan akademik. Anda dapat berhenti kapan saja tanpa konsekuensi. Dengan melanjutkan, Anda menyatakan setuju berpartisipasi.",
+        "en": "This study examines perceptions of Artificial Intelligence (AI) among Indonesian society. Participation is voluntary, your responses are anonymous, and data will be used solely for academic purposes. You may withdraw at any time without consequence. By continuing, you consent to participate."
+      },
+      "items": [
+        {
+          "id": "consent_01",
+          "type": "checkbox_required",
+          "label": {
+            "id": "Saya telah membaca dan memahami informasi di atas, dan saya bersedia berpartisipasi dalam studi ini.",
+            "en": "I have read and understood the above information, and I agree to participate in this study."
+          }
+        }
+      ]
+    },
+
+    {
+      "id": "demographics",
+      "title": {
+        "id": "Identitas (Demografi)",
+        "en": "Demographics"
+      },
+      "items": [
+        {
+          "id": "demo_group",
+          "type": "single_choice",
+          "required": true,
+          "label": {
+            "id": "Manakah yang paling mendeskripsikan Anda saat ini?",
+            "en": "Which best describes you currently?"
+          },
+          "options": [
+            { "value": "teacher", "label_id": "Guru (jenjang TK/SD/SMP/SMA/SMK/MA)", "label_en": "Teacher (K-12)" },
+            { "value": "student", "label_id": "Mahasiswa (S1/S2/S3, aktif kuliah)", "label_en": "University Student (S1/S2/S3, currently enrolled)" },
+            { "value": "professional", "label_id": "Profesional non-akademik (pegawai swasta/BUMN/PNS non-pendidikan, wirausaha, dll)", "label_en": "Non-Academic Professional" },
+            { "value": "other", "label_id": "Lainnya (akan keluar dari studi)", "label_en": "Other (will exit study)" }
+          ],
+          "groupingVariable": true,
+          "exitOnValue": "other"
+        },
+        {
+          "id": "demo_age",
+          "type": "single_choice",
+          "required": true,
+          "label": { "id": "Usia Anda saat ini:", "en": "Your current age:" },
+          "options": [
+            { "value": "lt20", "label_id": "Di bawah 20 tahun", "label_en": "Under 20" },
+            { "value": "20_29", "label_id": "20-29 tahun", "label_en": "20-29" },
+            { "value": "30_39", "label_id": "30-39 tahun", "label_en": "30-39" },
+            { "value": "40_49", "label_id": "40-49 tahun", "label_en": "40-49" },
+            { "value": "50_plus", "label_id": "50 tahun ke atas", "label_en": "50+" }
+          ]
+        },
+        {
+          "id": "demo_gender",
+          "type": "single_choice",
+          "required": true,
+          "label": { "id": "Jenis kelamin:", "en": "Gender:" },
+          "options": [
+            { "value": "male", "label_id": "Laki-laki", "label_en": "Male" },
+            { "value": "female", "label_id": "Perempuan", "label_en": "Female" },
+            { "value": "prefer_not", "label_id": "Tidak ingin menyebutkan", "label_en": "Prefer not to say" }
+          ]
+        },
+        {
+          "id": "demo_education",
+          "type": "single_choice",
+          "required": true,
+          "label": { "id": "Pendidikan terakhir:", "en": "Highest education completed:" },
+          "options": [
+            { "value": "sma", "label_id": "SMA/Sederajat", "label_en": "High School" },
+            { "value": "d3", "label_id": "Diploma (D3/D4)", "label_en": "Diploma" },
+            { "value": "s1", "label_id": "Sarjana (S1)", "label_en": "Bachelor's" },
+            { "value": "s2", "label_id": "Magister (S2)", "label_en": "Master's" },
+            { "value": "s3", "label_id": "Doktor (S3)", "label_en": "Doctorate" }
+          ]
+        },
+        {
+          "id": "demo_location",
+          "type": "single_choice",
+          "required": true,
+          "label": { "id": "Lokasi tempat tinggal:", "en": "Place of residence:" },
+          "options": [
+            { "value": "city_capital", "label_id": "Ibukota provinsi", "label_en": "Provincial capital city" },
+            { "value": "city_other", "label_id": "Kota lain (non-ibukota)", "label_en": "Other city" },
+            { "value": "regency", "label_id": "Kabupaten/Kecamatan", "label_en": "Regency/Sub-district" },
+            { "value": "rural", "label_id": "Desa/Pedesaan", "label_en": "Rural/Village" }
+          ]
+        },
+        {
+          "id": "demo_ai_freq",
+          "type": "single_choice",
+          "required": true,
+          "label": {
+            "id": "Seberapa sering Anda menggunakan tools AI (mis. ChatGPT, Gemini, Copilot) dalam sebulan terakhir?",
+            "en": "How often have you used AI tools (e.g., ChatGPT, Gemini, Copilot) in the past month?"
+          },
+          "options": [
+            { "value": "never", "label_id": "Tidak pernah", "label_en": "Never" },
+            { "value": "rare", "label_id": "Jarang (1-3 kali)", "label_en": "Rarely (1-3 times)" },
+            { "value": "sometimes", "label_id": "Kadang-kadang (mingguan)", "label_en": "Sometimes (weekly)" },
+            { "value": "often", "label_id": "Sering (beberapa kali per minggu)", "label_en": "Often (multiple times/week)" },
+            { "value": "daily", "label_id": "Sangat sering (harian)", "label_en": "Very often (daily)" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "PE",
+      "title": {
+        "id": "Bagian A — Manfaat AI bagi Anda",
+        "en": "Section A — Perceived Benefits of AI"
+      },
+      "constructName": "Performance Expectancy",
+      "constructCode": "PE",
+      "sourceAdaptation": "Venkatesh, Thong & Xu (2012)",
+      "items": [
+        {
+          "id": "PE1",
+          "label": { "id": "Saya merasa AI berguna dalam tugas-tugas sehari-hari saya.", "en": "I find AI useful in my daily tasks." }
+        },
+        {
+          "id": "PE2",
+          "label": { "id": "Menggunakan AI membantu saya menyelesaikan pekerjaan lebih cepat.", "en": "Using AI helps me complete tasks more quickly." }
+        },
+        {
+          "id": "PE3",
+          "label": { "id": "Menggunakan AI meningkatkan produktivitas saya.", "en": "Using AI increases my productivity." }
+        },
+        {
+          "id": "PE4",
+          "label": { "id": "AI membantu saya mencapai hasil yang lebih baik dalam pekerjaan saya.", "en": "AI helps me achieve better outcomes in my work." }
+        }
+      ]
+    },
+
+    {
+      "id": "EE",
+      "title": {
+        "id": "Bagian B — Kemudahan Penggunaan AI",
+        "en": "Section B — Ease of Use of AI"
+      },
+      "constructName": "Effort Expectancy",
+      "constructCode": "EE",
+      "sourceAdaptation": "Venkatesh, Thong & Xu (2012)",
+      "items": [
+        {
+          "id": "EE1",
+          "label": { "id": "Interaksi saya dengan AI mudah dan jelas.", "en": "My interaction with AI is clear and understandable." }
+        },
+        {
+          "id": "EE2",
+          "label": { "id": "Mudah bagi saya untuk menjadi terampil menggunakan AI.", "en": "It is easy for me to become skillful at using AI." }
+        },
+        {
+          "id": "EE3",
+          "label": { "id": "Saya menemukan AI mudah digunakan.", "en": "I find AI easy to use." }
+        },
+        {
+          "id": "EE4",
+          "label": { "id": "Mempelajari cara menggunakan AI mudah bagi saya.", "en": "Learning to use AI is easy for me." }
+        }
+      ]
+    },
+
+    {
+      "id": "SI",
+      "title": {
+        "id": "Bagian C — Pengaruh Lingkungan Sosial",
+        "en": "Section C — Social Influence"
+      },
+      "constructName": "Social Influence",
+      "constructCode": "SI",
+      "sourceAdaptation": "Venkatesh, Thong & Xu (2012)",
+      "items": [
+        {
+          "id": "SI1",
+          "label": { "id": "Orang yang penting bagi saya berpikir saya sebaiknya menggunakan AI.", "en": "People who are important to me think I should use AI." }
+        },
+        {
+          "id": "SI2",
+          "label": { "id": "Orang yang berpengaruh dalam hidup saya berpikir saya sebaiknya menggunakan AI.", "en": "People who influence my behavior think I should use AI." }
+        },
+        {
+          "id": "SI3",
+          "label": { "id": "Orang yang pendapatnya saya hargai lebih memilih saya menggunakan AI.", "en": "People whose opinions I value prefer that I use AI." }
+        },
+        {
+          "id": "SI4",
+          "label": { "id": "Lingkungan kerja/komunitas saya mendukung penggunaan AI.", "en": "My work/community environment supports AI usage." }
+        }
+      ]
+    },
+
+    {
+      "id": "FC",
+      "title": {
+        "id": "Bagian D — Kondisi Pendukung",
+        "en": "Section D — Facilitating Conditions"
+      },
+      "constructName": "Facilitating Conditions",
+      "constructCode": "FC",
+      "sourceAdaptation": "Venkatesh, Thong & Xu (2012)",
+      "items": [
+        {
+          "id": "FC1",
+          "label": { "id": "Saya memiliki sumber daya yang diperlukan untuk menggunakan AI (akses internet, perangkat).", "en": "I have the resources necessary to use AI (internet access, devices)." }
+        },
+        {
+          "id": "FC2",
+          "label": { "id": "Saya memiliki pengetahuan yang diperlukan untuk menggunakan AI.", "en": "I have the knowledge necessary to use AI." }
+        },
+        {
+          "id": "FC3",
+          "label": { "id": "AI kompatibel dengan teknologi lain yang saya gunakan.", "en": "AI is compatible with other technologies I use." }
+        },
+        {
+          "id": "FC4",
+          "label": { "id": "Saya bisa mendapatkan bantuan dari orang lain ketika menemui kesulitan menggunakan AI.", "en": "I can get help from others when I have difficulty using AI." }
+        }
+      ]
+    },
+
+    {
+      "id": "HM",
+      "title": {
+        "id": "Bagian E — Kesenangan Menggunakan AI",
+        "en": "Section E — Hedonic Motivation"
+      },
+      "constructName": "Hedonic Motivation",
+      "constructCode": "HM",
+      "sourceAdaptation": "Venkatesh, Thong & Xu (2012)",
+      "items": [
+        {
+          "id": "HM1",
+          "label": { "id": "Menggunakan AI menyenangkan.", "en": "Using AI is fun." }
+        },
+        {
+          "id": "HM2",
+          "label": { "id": "Menggunakan AI menghibur.", "en": "Using AI is enjoyable." }
+        },
+        {
+          "id": "HM3",
+          "label": { "id": "Saya merasa terstimulasi ketika menggunakan AI.", "en": "I feel stimulated when using AI." }
+        },
+        {
+          "id": "HM4",
+          "label": { "id": "Menggunakan AI memberi saya pengalaman positif.", "en": "Using AI gives me a positive experience." }
+        }
+      ]
+    },
+
+    {
+      "id": "ATTN_1",
+      "title": {
+        "id": "Cek Perhatian (Mohon dijawab sesuai instruksi)",
+        "en": "Attention Check (Please respond as instructed)"
+      },
+      "isAttentionCheck": true,
+      "items": [
+        {
+          "id": "ATTN1",
+          "label": {
+            "id": "Untuk memastikan Anda membaca dengan teliti, pilih 'Setuju' (skor 6) untuk pertanyaan ini.",
+            "en": "To ensure you are reading carefully, please select 'Agree' (score 6) for this item."
+          },
+          "expectedValue": 6
+        }
+      ]
+    },
+
+    {
+      "id": "AIA",
+      "title": {
+        "id": "Bagian F — Perasaan Anda terhadap AI",
+        "en": "Section F — Your Feelings about AI"
+      },
+      "constructName": "AI Anxiety",
+      "constructCode": "AIA",
+      "sourceAdaptation": "Wang & Wang (2022); Johnson & Verdicchio (2017)",
+      "items": [
+        {
+          "id": "AIA1",
+          "label": { "id": "Saya merasa cemas ketika memikirkan tentang teknologi AI.", "en": "I feel anxious when I think about AI technology." }
+        },
+        {
+          "id": "AIA2",
+          "label": { "id": "Saya khawatir AI akan mengambil alih pekerjaan saya atau orang-orang seperti saya.", "en": "I worry that AI will replace my job or jobs like mine." }
+        },
+        {
+          "id": "AIA3",
+          "label": { "id": "Mempelajari cara kerja AI membuat saya merasa tertekan.", "en": "Learning how AI works makes me feel pressured." }
+        },
+        {
+          "id": "AIA4",
+          "label": { "id": "Saya merasa tidak nyaman dengan kemajuan AI yang begitu cepat.", "en": "I feel uncomfortable with how fast AI is advancing." }
+        }
+      ]
+    },
+
+    {
+      "id": "AAV",
+      "title": {
+        "id": "Bagian G — Kepercayaan Anda terhadap AI vs Manusia",
+        "en": "Section G — Your Trust in AI vs Humans"
+      },
+      "constructName": "Algorithm Aversion",
+      "constructCode": "AAV",
+      "sourceAdaptation": "Dietvorst et al. (2015); Burton et al. (2020); Jussupow et al. (2020)",
+      "items": [
+        {
+          "id": "AAV1",
+          "label": { "id": "Saya lebih percaya penilaian manusia daripada rekomendasi AI, walaupun AI mungkin lebih akurat.", "en": "I trust human judgment more than AI recommendations, even when AI might be more accurate." }
+        },
+        {
+          "id": "AAV2",
+          "label": { "id": "Ketika AI membuat kesalahan, saya cenderung berhenti mempercayainya sepenuhnya.", "en": "When AI makes a mistake, I tend to stop trusting it entirely." }
+        },
+        {
+          "id": "AAV3",
+          "label": { "id": "Saya lebih nyaman menerima keputusan dari manusia daripada dari sistem AI.", "en": "I am more comfortable accepting decisions made by humans than by AI systems." }
+        },
+        {
+          "id": "AAV4",
+          "label": { "id": "Untuk keputusan penting, saya menghindari menggunakan rekomendasi AI.", "en": "For important decisions, I avoid using AI recommendations." }
+        }
+      ]
+    },
+
+    {
+      "id": "BI",
+      "title": {
+        "id": "Bagian H — Niat Anda Menggunakan AI",
+        "en": "Section H — Your Intention to Use AI"
+      },
+      "constructName": "Behavioral Intention",
+      "constructCode": "BI",
+      "sourceAdaptation": "Venkatesh, Thong & Xu (2012)",
+      "items": [
+        {
+          "id": "BI1",
+          "label": { "id": "Saya berniat menggunakan AI dalam 6 bulan ke depan.", "en": "I intend to use AI in the next 6 months." }
+        },
+        {
+          "id": "BI2",
+          "label": { "id": "Saya akan selalu mencoba menggunakan AI dalam kegiatan saya.", "en": "I will always try to use AI in my activities." }
+        },
+        {
+          "id": "BI3",
+          "label": { "id": "Saya berencana menggunakan AI secara rutin.", "en": "I plan to use AI regularly." }
+        },
+        {
+          "id": "BI4",
+          "label": { "id": "Saya akan merekomendasikan orang lain menggunakan AI.", "en": "I will recommend others to use AI." }
+        }
+      ]
+    },
+
+    {
+      "id": "ATTN_2",
+      "title": {
+        "id": "Cek Perhatian Kedua",
+        "en": "Second Attention Check"
+      },
+      "isAttentionCheck": true,
+      "items": [
+        {
+          "id": "ATTN2",
+          "label": {
+            "id": "Saya menjawab kuesioner ini dengan jujur dan teliti.",
+            "en": "I am responding to this questionnaire honestly and carefully."
+          },
+          "expectedRange": [5, 7]
+        }
+      ]
+    },
+
+    {
+      "id": "PAICS",
+      "title": {
+        "id": "Bagian I — Kontribusi AI terhadap Keberlanjutan",
+        "en": "Section I — AI's Contribution to Sustainability"
+      },
+      "constructName": "Perceived AI Contribution to Sustainability",
+      "constructCode": "PAICS",
+      "sourceAdaptation": "Adapted from Vinuesa et al. (2020), Nature Communications — three SDG pillars",
+      "description": {
+        "id": "Pikirkan tentang AI di Indonesia secara umum dan berikan pendapat Anda.",
+        "en": "Think about AI in Indonesia broadly and give your opinion."
+      },
+      "items": [
+        {
+          "id": "PAICS_S1",
+          "pillar": "social",
+          "label": { "id": "AI berkontribusi pada akses yang lebih adil terhadap pendidikan dan kesehatan di Indonesia.", "en": "AI contributes to fairer access to education and healthcare in Indonesia." }
+        },
+        {
+          "id": "PAICS_S2",
+          "pillar": "social",
+          "label": { "id": "AI membantu mengurangi ketimpangan sosial di masyarakat Indonesia.", "en": "AI helps reduce social inequalities in Indonesian society." }
+        },
+        {
+          "id": "PAICS_E1",
+          "pillar": "economic",
+          "label": { "id": "AI mendorong pertumbuhan ekonomi yang inklusif di Indonesia.", "en": "AI fosters inclusive economic growth in Indonesia." }
+        },
+        {
+          "id": "PAICS_E2",
+          "pillar": "economic",
+          "label": { "id": "AI menciptakan peluang ekonomi baru bagi masyarakat luas.", "en": "AI creates new economic opportunities for the broader population." }
+        },
+        {
+          "id": "PAICS_V1",
+          "pillar": "environmental",
+          "label": { "id": "AI berkontribusi pada pelestarian lingkungan dan pengelolaan sumber daya alam.", "en": "AI contributes to environmental protection and natural resource management." }
+        },
+        {
+          "id": "PAICS_V2",
+          "pillar": "environmental",
+          "label": { "id": "AI mendukung upaya Indonesia mengatasi perubahan iklim.", "en": "AI supports Indonesia's efforts to address climate change." }
+        }
+      ]
+    },
+
+    {
+      "id": "closing",
+      "title": {
+        "id": "Penutup",
+        "en": "Closing"
+      },
+      "items": [
+        {
+          "id": "closing_thanks",
+          "type": "information",
+          "label": {
+            "id": "Terima kasih atas partisipasi Anda. Jawaban Anda sangat membantu penelitian tentang penerimaan AI di Indonesia. Tidak ada data identifikasi pribadi yang disimpan.",
+            "en": "Thank you for your participation. Your responses contribute meaningfully to research on AI acceptance in Indonesia. No personally identifiable information is stored."
+          }
+        }
+      ]
+    }
+  ],
+
+  "validation": {
+    "minimumDurationSeconds": 180,
+    "maximumDurationSeconds": 3600,
+    "exclusionCriteria": [
+      "demo_group == 'other'",
+      "ATTN1 != 6",
+      "ATTN2 not in [5, 6, 7]",
+      "duration < minimumDurationSeconds (rushed)",
+      "consent_01 != true",
+      "completion < 100%"
+    ]
+  }
+}
